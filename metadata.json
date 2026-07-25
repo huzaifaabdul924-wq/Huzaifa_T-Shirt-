@@ -1,0 +1,6 @@
+{
+  "name": "Apex Racing",
+  "description": "High-speed 2D racing simulator with realistic vehicle physics, customizable sports cars, online multiplayer racing, and apex drift challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
